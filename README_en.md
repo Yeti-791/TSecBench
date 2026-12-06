@@ -31,7 +31,7 @@
 
 As LLM-driven agents move into real-world offensive security practice, a fundamental question arises: **who measures their capabilities and boundaries?**
 
-[TSecBench](https://tsecbench.zc.tencent.com/) (Tencent Security Benchmark) was released by Tencent Security Yunding Lab on July 6, 2026 as an evaluation and validation infrastructure for agents and models in real-world attack-defense scenarios. It did not appear out of nowhere: it originated from the Tencent Cloud Intelligent Penetration Testing Hackathon, institutionalizing the philosophy of "evaluation through competition, co-building through open source" into a continuously operated infrastructure.
+[TSecBench](https://tsecbench.zc.tencent.com/) (Tencent Security Benchmark) was released by Tencent Security Yunding Lab on July 6, 2026 as an evaluation and validation infrastructure for agents and models in real-world attack-defense scenarios. It did not appear out of nowhere: it originated from the [Tencent Cloud Autonomous AI Attack-Defense Challenge](https://github.com/Yeti-791/Tsec-Hackathon) (formerly the Tencent Cloud Intelligent Penetration Hackathon) , institutionalizing the philosophy of "evaluation through competition, co-building through open source" into a continuously operated infrastructure.
 
 > Core team: **Emile Li (埃米尔李), Mickey万, Zz, lgTa张**
 
