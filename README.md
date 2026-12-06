@@ -247,6 +247,6 @@ TSecBench 的发布，回应了一个在 AI 攻防时代愈发紧迫的问题：
 
 **TSecBench · 以赛促评 · 开源共建**
 
-[简体中文](README_zh.md) | [English](README_en.md)
+[简体中文](README.md) | [English](README_en.md)
 
 </div>
