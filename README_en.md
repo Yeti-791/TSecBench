@@ -247,6 +247,6 @@ For security researchers and developers, TSecBench provides both a standardized 
 
 **TSecBench · Evaluation through Competition · Co-building through Open Source**
 
-[简体中文](README_zh.md) | [English](README_en.md)
+[简体中文](README.md) | [English](README_en.md)
 
 </div>
