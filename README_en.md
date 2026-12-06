@@ -4,7 +4,7 @@
 
 **An Evaluation & Validation Infrastructure for Agents and Models in Real-World Offensive Security Scenarios**
 
-[简体中文](README_zh.md) | [English](README_en.md)
+[简体中文](README.md) | [English](README_en.md)
 
 *Tencent Security Yunding Lab · Released July 6, 2026*
 
