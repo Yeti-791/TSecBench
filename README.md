@@ -31,7 +31,7 @@
 
 随着大语言模型（LLM）驱动的智能体（Agent）逐步应用于网络攻防实践，一个基础性问题随之浮现：**谁来衡量它的能力与边界？**
 
-[TSecBench](https://tsecbench.zc.tencent.com/)（Tencent Security Benchmark）由腾讯安全云鼎实验室于 2026 年 7 月 6 日发布，是面向真实攻防场景的 Agent 与模型评测验证基础设施。它并非凭空诞生，而是源自腾讯云智能渗透黑客松这一真实赛事，将"以赛促评、开源共建"的理念沉淀为一项持续运营的基础设施。
+[TSecBench](https://tsecbench.zc.tencent.com/)（Tencent Security Benchmark）由腾讯安全云鼎实验室于 2026 年 7 月 6 日发布，是面向真实攻防场景的 Agent 与模型评测验证基础设施。它并非凭空诞生，而是源自[腾讯云智能渗透黑客松](https://github.com/Yeti-791/Tsec-Hackathon)这一真实赛事，将"以赛促评、开源共建"的理念沉淀为一项持续运营的基础设施。
 
 > 平台核心成员：**埃米尔李、Mickey万、Zz、lgTa张**
 
